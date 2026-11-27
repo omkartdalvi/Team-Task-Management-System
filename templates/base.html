@@ -1,0 +1,5 @@
+{% load static %}
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% block title %}Team Task Manager{% endblock %}</title><link rel="stylesheet" href="{% static 'css/style.css' %}"></head>
+<body><nav class="navbar"><a class="brand" href="/">TaskFlow</a><a class="navlink" href="/">Dashboard</a><a class="btn navbtn" href="{% url 'task_create' %}">+ Add Task</a></nav>
+<main class="container">{% block content %}{% endblock %}</main><footer>Team Task Management System · Django Project</footer><script src="{% static 'js/app.js' %}"></script></body></html>
